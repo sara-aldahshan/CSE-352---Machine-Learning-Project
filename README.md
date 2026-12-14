@@ -110,7 +110,7 @@ visualizations.
 
 ``` text
 .
-├── Machine_Learning_Project_Week13.ipynb
+├── Machine_Learning_Project_Final.ipynb
 └── README.md
 ```
 
@@ -194,8 +194,8 @@ execution environment and the exact library versions.
 
 ## Team
 
-Add the team members' names and student IDs here.
-
+Sara Aldahshan 22-101226
+Habiba Ahmed   22-1011143
 ## References
 
 -   UCI Machine Learning Repository, **Bank Marketing**:
